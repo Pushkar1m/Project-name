@@ -12,7 +12,7 @@ Tech Stack
 - Git & GitHub
 
  Projects
-- Portfolio Website (Coming Soon)
+- Portfolio Website 
 - Weather App
 - Quiz Game
 
